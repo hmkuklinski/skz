@@ -2,7 +2,7 @@ export default function Album({ name, year, imgSrc, previewClicked }){
     return (
         <div className="album-container" onClick={previewClicked}>
             <div className="album-cover">
-                <img src={imgSrc} alt={name} />
+                <img src={imgSrc} alt={name} load="lazy" />
             </div>
             <div className="album-info">
                 <div className="album-title">

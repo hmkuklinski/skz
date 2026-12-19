@@ -7,7 +7,7 @@ export default function Blog(){
         <div className="blog">
           <div className="blog-container">
             <BlogEntry 
-              imgsrc={"https://www.rollingstone.com/wp-content/uploads/2024/07/stray-kids.jpg?w=1227&h=920&crop=1"}
+              imgsrc={"/news/deadpool.webp"}
               title={"Deadpool and Wolverine- newest Stray Kids Members?"}
               date={"August 19th, 2024"}
               prev={"The friendship of Ryan Reynolds and Bangchan leads to a Deadpool and Wolverine cameo in the Chk Chk Boom MV."}
@@ -15,7 +15,7 @@ export default function Blog(){
               sub={"Hannah Kuklinski"}
             />
             <BlogEntry 
-              imgsrc={"https://hallyureviews.wordpress.com/wp-content/uploads/2024/07/stray-kids-.png"}
+              imgsrc={"/news/chkchkboom.png"}
               title={"Stray Kids Win ShowChampion Award with Chk Chk Boom"}
               date={"August 16th, 2024"}
               prev={"Stray Kids received Show Champion's Song Award for their title track Chk Chk Boom. It is their 3rd straight win on Show Champion."}
@@ -23,7 +23,7 @@ export default function Blog(){
               sub={"Hannah Kuklinski"}
             />
             <BlogEntry 
-              imgsrc={"https://pbs.twimg.com/media/GR-Fa4IbkAABAu5?format=jpg&name=900x900"}
+              imgsrc={"/news/dominate-tour.jpg"}
               title={"Stray Kids announce dominATE World Tour"}
               date={"July 9th, 2024"}
               prev={"Shortly after the release of ATE album, Stray Kids announce a World Tour from 2024-2025."}
@@ -31,7 +31,7 @@ export default function Blog(){
               sub={"Hannah Kuklinski"}
             />
             <BlogEntry 
-              imgsrc={"https://www.billboard.com/wp-content/uploads/2024/07/Stray-Kids-ATE-Press-cr-JYP-Entertainment-01-2024-billboard-1548.jpg?w=942&h=623&crop=1"}
+              imgsrc={"/news/billboard.png"}
               title={"Stray Kids hit #1 on Billboard Music Chart"}
               date={"June 13th, 2024"}
               prev={"The 5-STAR album received max ratings from listeners, who ended up pushing the album to the top spot of the Billboard 200 shortly after its release."}
@@ -39,7 +39,7 @@ export default function Blog(){
               sub={"Hannah Kuklinski"}
             />
             <BlogEntry 
-              imgsrc={"https://dispatch.cdnser.be/cms-content/uploads/2024/05/10/7d395b57-2fde-42e3-b72f-192f0a0d6013.png"}
+              imgsrc={"/news/charlieputh.png"}
               title={"Stray Kids Collab with Charlie Puth"}
               date={"May 14th, 2024"}
               prev={"Lastest collab spoiled by Tommy Hilfiger - Lose my Breath featuring Charlie Puth"}
@@ -47,7 +47,7 @@ export default function Blog(){
               sub={"Hannah Kuklinski"}
             />
             <BlogEntry 
-              imgsrc={"https://www.allkpop.com/upload/2024/04/content/110440/1712824803-stray-kids-asea-2024.jpg"}
+              imgsrc={"/news/daesang.webp"}
               title={"Stray Kids Win Daesang"}
               date={"April 11, 2024"}
               prev={"At the Asian Star Entertainment Awards, Stray Kids took home the Album of the Year award and Best Group award."}
@@ -55,7 +55,7 @@ export default function Blog(){
               sub={"Hannah Kuklinski"}
             />
             <BlogEntry 
-              imgsrc={"https://staticg.sportskeeda.com/editor/2024/03/6489e-17113942963358-1920.jpg"}
+              imgsrc={"/news/birthday.webp"}
               title={"Stray Kids celebrate 6th birthday"}
               date = {"March 25, 2024"}
               prev={"In a heartfelt tribute to Stays, the group released messages to fans on Instagram and released new content on YouTube."}
@@ -63,7 +63,7 @@ export default function Blog(){
               sub={"Hannah Kuklinski"}
             />
             <BlogEntry 
-              imgsrc={"https://staticg.sportskeeda.com/editor/2023/09/6ed23-16945827104068-1920.jpg"}
+              imgsrc={"/news/vmas.avif"}
               title={"Stray Kids make history at VMAs"}
               date={"September 17th, 2023"}
               prev={"For many, Stray Kids winning an award at the VMAs was not the main event. Many were eager to see how other celebrities, particularly Taylor Swift, reacted to their killer performance."}
@@ -71,7 +71,7 @@ export default function Blog(){
               sub={"Hannah Kuklinski"}
             />
             <BlogEntry 
-              imgsrc={"https://www.allkpop.com/upload/2022/10/content/011458/1664650686-image.png"}
+              imgsrc={"/news/vlive.webp"}
               title={"Why BangChan Stopped Going Live: Will He Return for Stay's Birthday?"}
               date={"July 24th, 2023"}
               prev={"It's been approximately 2 months since Stays have last seen BangChan in Channie's Room."}
@@ -79,7 +79,7 @@ export default function Blog(){
               sub={"Hannah Kuklinski"}
             />
             <BlogEntry 
-              imgsrc={"https://images.lifestyleasia.com/wp-content/uploads/sites/2/2023/07/20140353/Untitled-design-2023-07-20T113238.473-1600x900.jpg"}
+              imgsrc={"/news/versace.png"}
               title={"Hyunjin is Versace's new Global Ambassador!"}
               date={"July 24th, 2023"}
               prev={"This 4th generation kpop group has made a big breakthrough in regards to recent sponsorship brands and ambassador titles."}
@@ -87,7 +87,7 @@ export default function Blog(){
               sub={"Hannah Kuklinski"}
             />
             <BlogEntry 
-              imgsrc={"https://lh3.googleusercontent.com/r-bFFeaoc53EF6IkdOhLEV7AewAB3-YMOhNis4Kjbk_4plD24kn0oa-aGSaNG-2ADcOO6juR6m4FTFpcXMWW2con4bMKBex89Tj_Mo5P0HdWZA=w1200-h630-rj-pp-e365"}
+              imgsrc={"/news/lollapalooza.jpg"}
               title={"StrayKids headline Lolapalooza in Paris, France"}
               date={"July 24th, 2023"}
               prev={"The first-time appearance of 5STAR songs in a live performance! SKZ tore the stage up (and their pants)."}
