@@ -8,7 +8,7 @@ export default function BlogEntry({title,date, sub, prev, imgsrc, article}){
         <div className="blog-post">
             <div className="blog-box">
                 <div className="blog-img">
-                    <img src={imageSrc} alt="Blog Post"></img>
+                    <img src={imageSrc} alt="Blog Post" load="lazy"></img>
                 </div>
                 
                 <div className="blog-text">
